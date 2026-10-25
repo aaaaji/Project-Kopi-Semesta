@@ -1,0 +1,28 @@
+# Password dan konfigurasi rahasia
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor
+.vscode/
+.idea/
+
+# Database dan backup
+*.sql
+*.dump
+*.backup
+
+# Docker dan log
+*.log
+docker-data/
+postgres-data/
+odoo-data/
+
+# File sistem
+.DS_Store
+Thumbs.db
