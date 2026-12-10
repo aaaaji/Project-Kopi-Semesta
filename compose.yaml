@@ -18,7 +18,8 @@ services:
       retries: 10
 
   odoo:
-    image: odoo:19.0
+    build: .
+    image: kopi-semesta-odoo:19.0
     restart: unless-stopped
     depends_on:
       db:
